@@ -1,8 +1,8 @@
 {
   "provider": "axesso-amazon-data-service",
   "mode": "rapidapi",
-  "generatedAt": "2026-12-01T08:32:18.477Z",
-  "startedAt": "2026-12-01T08:31:38.312Z",
+  "generatedAt": "2026-12-08T06:06:27.025Z",
+  "startedAt": "2026-12-08T06:05:38.277Z",
   "marketplace": "US",
   "domain": "com",
   "queries": [
@@ -69,29 +69,29 @@
         "endpoint": "search",
         "query": "laptop",
         "page": 2,
-        "status": 429,
-        "message": "Axesso 429 Too Many Requests"
+        "status": 404,
+        "message": "Axesso 404 Not Found"
       },
       {
         "endpoint": "search",
         "query": "smartphone",
         "page": 1,
-        "status": 404,
-        "message": "Axesso 404 Not Found"
+        "status": 429,
+        "message": "Axesso 429 Too Many Requests"
       },
       {
         "endpoint": "search",
         "query": "smartphone",
         "page": 2,
-        "status": 429,
-        "message": "Axesso 429 Too Many Requests"
+        "status": 404,
+        "message": "Axesso 404 Not Found"
       },
       {
         "endpoint": "search",
         "query": "monitor",
         "page": 1,
-        "status": 404,
-        "message": "Axesso 404 Not Found"
+        "status": 429,
+        "message": "Axesso 429 Too Many Requests"
       },
       {
         "endpoint": "search",
@@ -104,36 +104,36 @@
         "endpoint": "search",
         "query": "keyboard",
         "page": 1,
-        "status": 429,
-        "message": "Axesso 429 Too Many Requests"
+        "status": 404,
+        "message": "Axesso 404 Not Found"
       },
       {
         "endpoint": "search",
         "query": "keyboard",
         "page": 2,
-        "status": 404,
-        "message": "Axesso 404 Not Found"
-      },
-      {
-        "endpoint": "search",
-        "query": "mouse",
-        "page": 1,
         "status": 429,
         "message": "Axesso 429 Too Many Requests"
       },
       {
         "endpoint": "search",
         "query": "mouse",
-        "page": 2,
+        "page": 1,
         "status": 404,
         "message": "Axesso 404 Not Found"
+      },
+      {
+        "endpoint": "search",
+        "query": "mouse",
+        "page": 2,
+        "status": 429,
+        "message": "Axesso 429 Too Many Requests"
       },
       {
         "endpoint": "search",
         "query": "air fryer",
         "page": 1,
-        "status": 429,
-        "message": "Axesso 429 Too Many Requests"
+        "status": 404,
+        "message": "Axesso 404 Not Found"
       },
       {
         "endpoint": "search",
@@ -160,43 +160,43 @@
         "endpoint": "search",
         "query": "running shoes",
         "page": 1,
-        "status": 429,
-        "message": "Axesso 429 Too Many Requests"
+        "status": 404,
+        "message": "Axesso 404 Not Found"
       },
       {
         "endpoint": "search",
         "query": "running shoes",
         "page": 2,
-        "status": 404,
-        "message": "Axesso 404 Not Found"
-      },
-      {
-        "endpoint": "search",
-        "query": "backpack",
-        "page": 1,
         "status": 429,
         "message": "Axesso 429 Too Many Requests"
       },
       {
         "endpoint": "search",
         "query": "backpack",
-        "page": 2,
+        "page": 1,
         "status": 404,
         "message": "Axesso 404 Not Found"
       },
       {
         "endpoint": "search",
-        "query": "coffee maker",
-        "page": 1,
+        "query": "backpack",
+        "page": 2,
         "status": 429,
         "message": "Axesso 429 Too Many Requests"
       },
       {
         "endpoint": "search",
         "query": "coffee maker",
-        "page": 2,
+        "page": 1,
         "status": 404,
         "message": "Axesso 404 Not Found"
+      },
+      {
+        "endpoint": "search",
+        "query": "coffee maker",
+        "page": 2,
+        "status": 429,
+        "message": "Axesso 429 Too Many Requests"
       }
     ]
   },
