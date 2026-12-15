@@ -1,8 +1,8 @@
 {
   "provider": "axesso-amazon-data-service",
   "mode": "rapidapi",
-  "generatedAt": "2026-12-08T06:06:27.025Z",
-  "startedAt": "2026-12-08T06:05:38.277Z",
+  "generatedAt": "2026-12-15T13:56:21.846Z",
+  "startedAt": "2026-12-15T13:55:35.251Z",
   "marketplace": "US",
   "domain": "com",
   "queries": [
@@ -41,8 +41,8 @@
         "endpoint": "search",
         "query": "wireless headphones",
         "page": 2,
-        "status": 429,
-        "message": "Axesso 429 Too Many Requests"
+        "status": 404,
+        "message": "Axesso 404 Not Found"
       },
       {
         "endpoint": "search",
@@ -69,29 +69,29 @@
         "endpoint": "search",
         "query": "laptop",
         "page": 2,
-        "status": 404,
-        "message": "Axesso 404 Not Found"
+        "status": 429,
+        "message": "Axesso 429 Too Many Requests"
       },
       {
         "endpoint": "search",
         "query": "smartphone",
         "page": 1,
-        "status": 429,
-        "message": "Axesso 429 Too Many Requests"
+        "status": 404,
+        "message": "Axesso 404 Not Found"
       },
       {
         "endpoint": "search",
         "query": "smartphone",
         "page": 2,
-        "status": 404,
-        "message": "Axesso 404 Not Found"
+        "status": 429,
+        "message": "Axesso 429 Too Many Requests"
       },
       {
         "endpoint": "search",
         "query": "monitor",
         "page": 1,
-        "status": 429,
-        "message": "Axesso 429 Too Many Requests"
+        "status": 404,
+        "message": "Axesso 404 Not Found"
       },
       {
         "endpoint": "search",
@@ -104,29 +104,29 @@
         "endpoint": "search",
         "query": "keyboard",
         "page": 1,
-        "status": 404,
-        "message": "Axesso 404 Not Found"
+        "status": 429,
+        "message": "Axesso 429 Too Many Requests"
       },
       {
         "endpoint": "search",
         "query": "keyboard",
         "page": 2,
-        "status": 429,
-        "message": "Axesso 429 Too Many Requests"
-      },
-      {
-        "endpoint": "search",
-        "query": "mouse",
-        "page": 1,
         "status": 404,
         "message": "Axesso 404 Not Found"
       },
       {
         "endpoint": "search",
         "query": "mouse",
-        "page": 2,
+        "page": 1,
         "status": 429,
         "message": "Axesso 429 Too Many Requests"
+      },
+      {
+        "endpoint": "search",
+        "query": "mouse",
+        "page": 2,
+        "status": 404,
+        "message": "Axesso 404 Not Found"
       },
       {
         "endpoint": "search",
@@ -139,22 +139,22 @@
         "endpoint": "search",
         "query": "air fryer",
         "page": 2,
-        "status": 404,
-        "message": "Axesso 404 Not Found"
-      },
-      {
-        "endpoint": "search",
-        "query": "vacuum cleaner",
-        "page": 1,
         "status": 429,
         "message": "Axesso 429 Too Many Requests"
       },
       {
         "endpoint": "search",
         "query": "vacuum cleaner",
-        "page": 2,
+        "page": 1,
         "status": 404,
         "message": "Axesso 404 Not Found"
+      },
+      {
+        "endpoint": "search",
+        "query": "vacuum cleaner",
+        "page": 2,
+        "status": 429,
+        "message": "Axesso 429 Too Many Requests"
       },
       {
         "endpoint": "search",
