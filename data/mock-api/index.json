@@ -1,7 +1,7 @@
 {
   "apiVersion": "mock-v1",
   "mock": true,
-  "generatedAt": "2026-12-22T00:35:07.605Z",
+  "generatedAt": "2026-12-29T01:54:54.892Z",
   "endpoints": {
     "products": "./products.json",
     "reviews": "./reviews.json",

@@ -1,8 +1,8 @@
 {
   "provider": "axesso-amazon-data-service",
   "mode": "rapidapi",
-  "generatedAt": "2026-12-22T00:35:07.566Z",
-  "startedAt": "2026-12-22T00:34:22.870Z",
+  "generatedAt": "2026-12-29T01:54:54.850Z",
+  "startedAt": "2026-12-29T01:53:51.202Z",
   "marketplace": "US",
   "domain": "com",
   "queries": [
@@ -69,22 +69,22 @@
         "endpoint": "search",
         "query": "laptop",
         "page": 2,
-        "status": 429,
-        "message": "Axesso 429 Too Many Requests"
-      },
-      {
-        "endpoint": "search",
-        "query": "smartphone",
-        "page": 1,
         "status": 404,
         "message": "Axesso 404 Not Found"
       },
       {
         "endpoint": "search",
         "query": "smartphone",
-        "page": 2,
+        "page": 1,
         "status": 429,
         "message": "Axesso 429 Too Many Requests"
+      },
+      {
+        "endpoint": "search",
+        "query": "smartphone",
+        "page": 2,
+        "status": 404,
+        "message": "Axesso 404 Not Found"
       },
       {
         "endpoint": "search",
@@ -139,29 +139,29 @@
         "endpoint": "search",
         "query": "air fryer",
         "page": 2,
-        "status": 404,
-        "message": "Axesso 404 Not Found"
-      },
-      {
-        "endpoint": "search",
-        "query": "vacuum cleaner",
-        "page": 1,
         "status": 429,
         "message": "Axesso 429 Too Many Requests"
       },
       {
         "endpoint": "search",
         "query": "vacuum cleaner",
-        "page": 2,
+        "page": 1,
         "status": 404,
         "message": "Axesso 404 Not Found"
+      },
+      {
+        "endpoint": "search",
+        "query": "vacuum cleaner",
+        "page": 2,
+        "status": 429,
+        "message": "Axesso 429 Too Many Requests"
       },
       {
         "endpoint": "search",
         "query": "running shoes",
         "page": 1,
-        "status": 429,
-        "message": "Axesso 429 Too Many Requests"
+        "status": 404,
+        "message": "Axesso 404 Not Found"
       },
       {
         "endpoint": "search",
@@ -188,8 +188,8 @@
         "endpoint": "search",
         "query": "coffee maker",
         "page": 1,
-        "status": 404,
-        "message": "Axesso 404 Not Found"
+        "status": 429,
+        "message": "Axesso 429 Too Many Requests"
       },
       {
         "endpoint": "search",
